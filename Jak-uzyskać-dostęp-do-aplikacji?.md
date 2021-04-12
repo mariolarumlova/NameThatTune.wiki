@@ -1,4 +1,4 @@
-Cześć! Cieszę się, że chcesz skorzystać z mojej aplikacji :) Jest to na razie wersja prototypowa, więc żeby z niej skorzystać, musisz się ze mną skontaktować (np. napisać do mnie maila na mariolarumlova@gmail.com), żebym mogła Cię dodać do listy testerów.
+Cześć! Cieszę się, że chcesz skorzystać z mojej aplikacji :) Jest to na razie wersja prototypowa, więc żeby z niej skorzystać, musisz się ze mną skontaktować (np. napisać do mnie maila na mariolarumlova@gmail.com), żebym mogła Cię dodać do listy testerów. W tym celu podaj mi swój adres Gmail.
 
 Żeby skorzystać z obecnej aplikacji, musisz spełnić kilka prostych warunków:
 1. Musisz mieć konto Google.
