@@ -3,6 +3,6 @@ Cześć! Cieszę się, że chcesz skorzystać z mojej aplikacji :) Jest to na ra
 Żeby skorzystać z obecnej aplikacji, musisz spełnić kilka prostych warunków:
 1. Musisz mieć konto Google.
 2. Musisz mieć utworzony kanał na YouTube
-![Creating YouTube channel](https://ibb.co/HVKtLm6)
+![Creating YouTube channel](https://i.ibb.co/9NpbmR6/Screenshot-2021-04-12-162411.png)
 3. Musisz mieć utworzoną przynajmniej jedną utworzoną przez siebie playlistę na swoim kanale (może być prywatna).
-![Created playlists](https://ibb.co/vVJpdsM)
+![Created playlists](https://i.ibb.co/5G5mjYJ/Screenshot-2021-04-12-162733.png)
