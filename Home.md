@@ -6,3 +6,5 @@ Cześć! Cieszę się, że chcesz skorzystać z mojej aplikacji :) Jest to na ra
 ![Creating YouTube channel](https://i.ibb.co/9NpbmR6/Screenshot-2021-04-12-162411.png)
 3. Musisz mieć utworzoną przynajmniej jedną utworzoną przez siebie playlistę na swoim kanale (może być prywatna).
 ![Created playlists](https://i.ibb.co/5G5mjYJ/Screenshot-2021-04-12-162733.png)
+
+Jeśli spełniasz wszystkie wymagania, to możesz zacząć [korzystać z aplikacji](https://github.com/mariolarumlova/NameThatTune/wiki/Pierwsze-uruchomienie---Quick-start) :)
